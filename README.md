@@ -109,7 +109,7 @@ The result is an answer grounded in **your documents** and **fresh sources**, no
 </table>
 
 <details>
-<summary><b>More screens</b></summary>
+<summary><b>More screens (Tap Me)</b></summary>
 
 <br>
 
